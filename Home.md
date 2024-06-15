@@ -39,11 +39,7 @@ if you like to add or edit the core logics of the codes
 1. Clone the repository:
    ```bash
    git clone https://github.com/yourusername/monresql.git
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/monresql.git
 
 2. get as go library :
-   ```bash   go get github.com/Havenganesh/monresql
-
-
+   ```bash
+   go get github.com/Havenganesh/monresql
