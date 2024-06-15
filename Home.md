@@ -14,21 +14,27 @@ Monresql is a specialized library designed to facilitate efficient data replicat
 
 ## API Reference
 
-### `loadMapFile()`
+### `LoadFieldsMap()`
 
 Loads a mapping file to define how MongoDB documents should be mapped to PostgreSQL tables.
 
-### `validatePostgresTable()`
+### `ValidateOrCreatePostgresTable()`
 
 Validates the existence of a PostgreSQL table to ensure it's ready for data replication.
 
-### `replicate()`
+### `Replicate()`
 
 Initiates the data replication process from MongoDB to PostgreSQL based on the loaded mapping.
 
-### `sync()`
+### `Sync()`
 
 Starts the synchronization process, ensuring that changes in MongoDB are reflected in PostgreSQL in real-time and also save the marker to sync from the last stopped mark if the service stopped
+
+### `NewSyncOptions()`
+
+NewSyncOptions will return the pointer of the syncoptions struct with default values of 
+&syncOptions{checkpoint: true, checkPointPeriod: time.Minute * 1, lastEpoch: 0, reportPeriod: time.Minute * 1}
+then you can edit and change the values by set methods
 
 ## Getting Started
 
