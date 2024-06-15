@@ -36,14 +36,14 @@ Starts the synchronization process, ensuring that changes in MongoDB are reflect
 
 To install Monresql, follow these steps:
 if you like to add or edit the core logics of the codes
-1. Clone the repository: 
-   ```bash   git clone https://github.com/Havenganesh/monresql.git
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/monresql.git
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/monresql.git
 
 2. get as go library :
    ```bash   go get github.com/Havenganesh/monresql
 
-To install Monresql, follow these steps:
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/monresql.git
