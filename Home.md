@@ -33,6 +33,7 @@ Starts the synchronization process, ensuring that changes in MongoDB are reflect
 ### `NewSyncOptions()`
 
 NewSyncOptions will return the pointer of the syncoptions struct with default values of 
+
 &syncOptions{checkpoint: true, checkPointPeriod: time.Minute * 1, lastEpoch: 0, reportPeriod: time.Minute * 1}
 then you can edit and change the values by set methods
 
