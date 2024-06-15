@@ -28,7 +28,7 @@ Initiates the data replication process from MongoDB to PostgreSQL based on the l
 
 ### `sync()`
 
-Starts the synchronization process, ensuring that changes in MongoDB are reflected in PostgreSQL in real-time or based on defined intervals.
+Starts the synchronization process, ensuring that changes in MongoDB are reflected in PostgreSQL in real-time and also save the marker to sync from the last stopped mark if the service stopped
 
 ## Getting Started
 
